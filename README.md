@@ -4,6 +4,7 @@ A minimal Flask web app with two pages:
 
 - `/` says "Hello from Gerry"
 - `/about` answers "What would you build if it took an evening instead of a quarter?"
+- /contact tests contact input form
 
 ## Install
 
