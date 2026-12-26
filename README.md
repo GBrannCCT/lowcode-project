@@ -1,6 +1,9 @@
 # lowcode-project
 
-A minimal Flask web app. It serves one page at `/` that says "Hello from Gerry".
+A minimal Flask web app with two pages:
+
+- `/` says "Hello from Gerry"
+- `/about` answers "What would you build if it took an evening instead of a quarter?"
 
 ## Install
 
